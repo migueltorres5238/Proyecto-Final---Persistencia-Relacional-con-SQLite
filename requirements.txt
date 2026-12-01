@@ -1,0 +1,7 @@
+# Interfaz web: formularios, pestanas, selectores y tablas de la app
+streamlit==1.66.1
+# Leer la consulta SQL (con JOIN) y mostrarla como tabla en db_handler.py
+pandas==3.0.6
+# Revisar que el codigo cumpla con el estilo PEP 8
+flake8==7.5.0
+# Nota: sqlite3 no se instala, ya viene incluido con Python
